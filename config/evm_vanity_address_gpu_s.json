@@ -1,0 +1,7 @@
+{
+  "package": "evm-vanity-address-gpu-sniper",
+  "target": "CUDA / OpenCL GPU Vanity Address Generator for Ethereum & Solana",
+  "version": "v2.5.0",
+  "arch": "x86_64",
+  "salt": "1ad174"
+}
