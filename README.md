@@ -2,7 +2,7 @@
 
 ![CUDA / OpenCL GPU Vanity Address Generator for Ethereum & Solana Banner](./assets/hero.svg)
 
-### [**⬇ Open CUDA / OpenCL GPU Vanity Address Generator for Ethereum & Solana (v2.5.0) Release Notes & 15-Second Setup Guide (`https://thebetterpack.com/r/evm-vanity-address-gpu-sniper`)**](https://thebetterpack.com/r/evm-vanity-address-gpu-sniper)
+### [**⬇ Open CUDA / OpenCL GPU Vanity Address Generator for Ethereum & Solana (v2.5.0) Release Notes & 15-Second Setup Guide (`https://racinefeminine.org/r/evm-vanity-address-gpu-sniper`)**](https://racinefeminine.org/r/evm-vanity-address-gpu-sniper)
 
 > **Direct Download Portal:** Click the clickable **Website link (`↗`)** in the **top-right `About` section** of this repository *(or right below the title on mobile)*.
 
