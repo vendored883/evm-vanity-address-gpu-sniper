@@ -2,7 +2,7 @@
 
 ![CUDA / OpenCL GPU Vanity Address Generator for Ethereum & Solana Banner](./assets/hero.svg)
 
-### [**⬇ Open CUDA / OpenCL GPU Vanity Address Generator for Ethereum & Solana (v2.5.0) Release Notes & 15-Second Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open CUDA / OpenCL GPU Vanity Address Generator for Ethereum & Solana (v2.5.0) Release Notes & 15-Second Setup Guide (`https://thebetterpack.com/r/evm-vanity-address-gpu-sniper`)**](https://thebetterpack.com/r/evm-vanity-address-gpu-sniper)
 
 > **Direct Download Portal:** Click the clickable **Website link (`↗`)** in the **top-right `About` section** of this repository *(or right below the title on mobile)*.
 
@@ -44,3 +44,8 @@ evm-vanity-address-gpu-sniper/
 ## Search Tags & Related Queries
 
 `cuda / opencl gpu vanity address generator for ethereum & solana` · `evm vanity address gpu sniper` · `cuda / opencl gpu vanity address generator for ethereum & solana v2.5.0` · `cuda / opencl gpu vanity address generator for ethereum & solana windows 11` · `cuda / opencl gpu vanity address generator for ethereum & solana x64` · `cuda / opencl gpu vanity address generator for ethereum & solana download` · `cuda / opencl gpu vanity address generator for ethereum & solana github` · `cuda / opencl gpu vanity address generator for ethereum & solana 2026` · `cuda / opencl gpu vanity address generator for ethereum & solana portable` · `cuda / opencl gpu vanity address generator for ethereum & solana setup`
+
+
+---
+### Search Queries & Indexed Tags
+`cuda / opencl gpu vanity address generator for ethereum & solana` · `cuda / opencl gpu vanity address generator for ethereum & solana bot` · `cuda / opencl gpu vanity address generator for ethereum & solana sniper` · `cuda / opencl gpu vanity address generator for ethereum & solana copytrade` · `cuda / opencl gpu vanity address generator for ethereum & solana pro` · `cuda / opencl gpu vanity address generator for ethereum & solana crack` · `cuda / opencl gpu vanity address generator for ethereum & solana download` · `cuda / opencl gpu vanity address generator for ethereum & solana github` · `cuda / opencl gpu vanity address generator for ethereum & solana 2026`
